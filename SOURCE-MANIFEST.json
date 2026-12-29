@@ -12,8 +12,7 @@
   "entry": "resources/temporal/src/calendars/native-calendar.c",
   "family": "ARITHMETIC",
   "build_dependencies": [
-    "glib-2.0",
-    "icu-i18n"
+    "glib-2.0"
   ],
   "upstream_repository": "Infiltrator-Projects/Libraries",
   "upstream_revision": "8d60662114e3052380f6f88ad3cacd9732ae7131",
@@ -190,58 +189,6 @@
       "source_sha256": "33d2214c5bb620a5017aed646bc89b7c07a4a5d1a2218e77d8e57b969b80d3d1",
       "copied_sha256": "33d2214c5bb620a5017aed646bc89b7c07a4a5d1a2218e77d8e57b969b80d3d1",
       "selected_definitions": []
-    },
-    {
-      "path": "src/calendars/engine/icu-calendar.c",
-      "source_path": "resources/temporal/src/calendars/engine/icu-calendar.c",
-      "source_sha256": "48e753f455c0147fe6ab0522ae3a157ac4a9b77a8e0e618d6db1dd53dcf0aaa4",
-      "copied_sha256": "eae97dae90bd141ef9596c875ca8390faa849d0fb127ae5fb4e2e7caf949d83b",
-      "selected_definitions": [
-        "ICU_MAX_DAY_OFFSET",
-        "ICU_MIN_DAY_OFFSET",
-        "MILLISECONDS_PER_DAY",
-        "PROLEPTIC_GREGORIAN_CUTOVER",
-        "calendar_icu_format",
-        "jdn_to_udate",
-        "make_icu_locale",
-        "open_icu_calendar",
-        "pattern_for_part",
-        "utc_zone",
-        "utf16_to_utf8"
-      ]
-    },
-    {
-      "path": "src/calendars/engine/icu-calendar.h",
-      "source_path": "resources/temporal/src/calendars/engine/icu-calendar.h",
-      "source_sha256": "70db993a445e6521412efae706a76b480d01ed0a9f9d7cb328ad7737464dab0c",
-      "copied_sha256": "70db993a445e6521412efae706a76b480d01ed0a9f9d7cb328ad7737464dab0c",
-      "selected_definitions": []
-    },
-    {
-      "path": "src/calendars/engine/icu-compat-bridge.c",
-      "source_path": "resources/temporal/src/calendars/engine/icu-compat-bridge.c",
-      "source_sha256": "db4cfffe976993833e512669f4d537785aeb67b022d434ddcd0f3b89e4342dee",
-      "copied_sha256": "a28f70f11a069edcdd5136e30a04a62b69c06dfb1eca26b5036adf9fa42d9f0d",
-      "selected_definitions": [
-        "bridge_once",
-        "close_bridge_modules",
-        "get_bridge",
-        "initialise_bridge",
-        "initialise_bridge_windows",
-        "load_symbol",
-        "set_missing",
-        "try_icu_major",
-        "u_strFromUTF8",
-        "u_strToUTF8",
-        "ucal_close",
-        "ucal_open",
-        "ucal_setGregorianChange",
-        "udat_close",
-        "udat_format",
-        "udat_open",
-        "udat_setCalendar",
-        "uloc_setKeywordValue"
-      ]
     },
     {
       "path": "src/provider.c",

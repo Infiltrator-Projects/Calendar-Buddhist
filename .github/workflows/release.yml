@@ -23,7 +23,7 @@ jobs:
         run: |
           set -euo pipefail
           missing=()
-          for p in build-essential binutils pkg-config libglib2.0-dev libicu-dev gettext locales git; do
+          for p in build-essential binutils pkg-config libglib2.0-dev gettext locales git; do
             status=$(dpkg-query -W -f='${Status}' "$p" 2>/dev/null || true)
             [[ "$status" == 'install ok installed' ]] || missing+=("$p")
           done
@@ -53,6 +53,7 @@ jobs:
           "$installer" --profile aggressive --system-package-mode --build-only --output "$native_work/debs"
           native_debs=("$native_work/debs"/*.deb)
           test "${#native_debs[@]}" -eq 1
+          bash tests/check-native-date.sh dist/*.deb "${native_debs[0]}"
           test -s "${native_debs[0]}"
           dpkg-deb -e "${native_debs[0]}" "$native_work/control"
           for hook in preinst postinst prerm postrm triggers; do test ! -e "$native_work/control/$hook"; done

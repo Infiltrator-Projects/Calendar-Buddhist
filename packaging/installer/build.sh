@@ -61,7 +61,6 @@ if ((${#missing[@]})); then
     "${apt[@]}" update
     packages=(build-essential binutils pkg-config tar gzip git gettext locales)
     if requires glib-2.0; then packages+=(libglib2.0-dev); fi
-    if requires icu-i18n; then packages+=(libicu-dev); fi
     "${apt[@]}" install -y --no-install-recommends "${packages[@]}"
   else
     printf 'Missing build prerequisites: %s\n' "${missing[*]}" >&2;exit 1
@@ -121,9 +120,6 @@ build_package() {
   libc_min=${libc_min:-2.34}
   local deps="libc6 (>= $libc_min)"
   if requires glib-2.0; then deps+=', libglib2.0-0 (>= 2.74) | libglib2.0-0t64 (>= 2.74)'; fi
-  if requires icu-i18n; then
-    deps+=', libicu72 | libicu73 | libicu74 | libicu75 | libicu76 | libicu77 | libicu78 | libicu79 | libicu80 | libicu81'
-  fi
   local checksum arch
   checksum=$(sha256sum "$stage/$resource" | cut -d' ' -f1)
   arch=$(dpkg --print-architecture)
