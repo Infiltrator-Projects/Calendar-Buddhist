@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 #pragma once
 #include "core.hpp"
-#include <infiltratr/utf8.h>
+#include "unicode.hpp"
 #include <langinfo.h>
 #pragma weak nl_langinfo
 
@@ -12,7 +12,7 @@ inline const char* label(nl_item item,const char* fallback) {
         if (s && *s) {
             size_t n=0;
             while (n<INFILTRATR_TEMPORAL_CALENDAR_TEXT_CAPACITY && s[n]) ++n;
-            if (n<INFILTRATR_TEMPORAL_CALENDAR_TEXT_CAPACITY && infiltratr_utf8_validate(s,n))
+            if (n<INFILTRATR_TEMPORAL_CALENDAR_TEXT_CAPACITY && valid_utf8(s,n))
                 return s;
         }
     }
