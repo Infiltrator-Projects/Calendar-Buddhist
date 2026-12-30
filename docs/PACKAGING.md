@@ -1,3 +1,5 @@
+> Historical notes for the previous implementation at `fbf18d5fadd5`. See the [current packaging](../README.md#packaging).
+
 # Buddhist Era Calendar packaging
 
 Version: `VERSION`. Package: `infiltrator-calendar-buddhist`.

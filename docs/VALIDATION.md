@@ -1,3 +1,5 @@
+> Historical notes for the previous implementation at `fbf18d5fadd5`. See the [current build and test](../README.md#build-and-test).
+
 # Buddhist Era Calendar — copy validation
 
 ## Completed checks
