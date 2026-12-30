@@ -2,11 +2,8 @@
 
 Buddhist years can follow several regional traditions. This resource implements the modern Thai-style numeric era superimposed on a proleptic Gregorian date. In particular it represents a solar convention. Religious observances based on lunar phases require a different chronology.
 
-The InfiltratorOS calendar resource `buddhist` implements the [Buddhist Era Calendar reference](docs/reference/README.md). The reference covers the selected historical convention, calculations, numerical limits, worked examples, vocabulary, public interface and sources.
+The InfiltratorOS calendar resource `buddhist` implements the rules in the [Buddhist Era Calendar manual](docs/GUIDE.pdf). The PDF includes the historical convention, calculations, numerical limits, worked examples, vocabulary, public interface, reconstruction procedure, tests and sources.
 
-- [Offline reconstruction and independent testing](docs/reference/REBUILD.md)
-- [Feature and evidence register](docs/reference/COVERAGE.md)
-- [Illustrated reading guide](docs/GUIDE.pdf)
 - [Source history](SOURCE.md)
 
 ## Build and verify
