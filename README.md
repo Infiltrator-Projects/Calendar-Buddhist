@@ -23,3 +23,7 @@ The portable resource is `build/Buddhist Era Calendar.so`. Use `make deb` in a c
 ## Model boundary
 
 No April New Year transition, lunations, Vesak computation or national calendar adoption is implied. Treat this as a continuous projection.
+
+## Installed files
+
+The portable and native packages install `/System/Libraries/Calendars/Buddhist Era.so` and `/System/Resources/Manuals/Calendars/Buddhist Era.pdf`. The package identifier remains `calendar-buddhist`.
