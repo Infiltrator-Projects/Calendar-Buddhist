@@ -21,7 +21,6 @@
   "history": "Buddhist Era numbering commemorates a traditional chronology associated with the Buddha. Thailand uses Buddhist Era year numbers for civil dates.",
   "limits": "This is not a universal historical Buddhist chronology. It does not reproduce Thailand's former April New Year or all regional religious conventions.",
   "sources": [
-    "https://www.thaiyear.com/en/convert/",
     "https://github.com/Infiltrator-Projects/Calendar-Buddhist",
     "Model evidence: https://github.com/Infiltrator-Projects/Calendar-Buddhist/blob/main/docs/MODEL.md"
   ]
